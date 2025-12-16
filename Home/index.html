@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MAYDAQ TOURS & SAFARI</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #1f2937;
+    }
+
+    /* Navbar */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.65);
+      backdrop-filter: blur(6px);
+      z-index: 1000;
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #ffffff;
+    }
+
+    .nav img {
+      height: 50px;
+    }
+
+    .nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+    }
+
+    .nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero Section */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("images/hero.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #ffffff;
+      padding-top: 70px;
+    }
+
+    .hero-content {
+      max-width: 900px;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+      color: #6f2f09; /* HERO H1 COLOR */
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      opacity: 0.95;
+      color: #6f2f09; /* HERO PARAGRAPH COLOR */
+    }
+
+    .hero-buttons a {
+      text-decoration: none;
+      padding: 14px 28px;
+      margin: 0 8px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: #0ea5e9;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #0284c7;
+    }
+
+    .btn-secondary {
+      border: 2px solid #ffffff;
+      color: #ffffff;
+    }
+
+    .btn-secondary:hover {
+      background: #ffffff;
+      color: #000000;
+    }
+
+    /* About Section */
+    .about {
+      padding: 80px 20px;
+      background: #f9fafb;
+      text-align: center;
+    }
+
+    .about h2 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    .about p {
+      max-width: 900px;
+      margin: auto;
+      font-size: 1.05rem;
+      color: #374151;
+    }
+
+    /* Services Section */
+    .services {
+      padding: 80px 20px;
+      background: #ffffff;
+    }
+
+    .services h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+    }
+
+    .service-grid {
+      max-width: 1100px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .service-card {
+      background: #f3f4f6;
+      padding: 30px 25px;
+      border-radius: 16px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      font-weight: 600;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 80px 20px;
+      background: #f9fafb;
+      text-align: center;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 30px;
+      background: #22c55e;
+      color: #ffffff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: #020617;
+      color: #e5e7eb;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #38bdf8;
+    }
+
+    /* WhatsApp Button */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #ffffff;
+      padding: 14px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+
+      .nav a {
+        margin-left: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="nav">
+      <img src="images/logo.png" alt="MAYDAQ TOURS & SAFARI Logo">
+      <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>MAYDAQ TOURS & SAFARI</h1>
+      <p>Explore the Experience in Arabia Beyond Travel.</p>
+      <div class="hero-buttons">
+        <a href="#services" class="btn-primary">View Packages</a>
+        <a href="#contact" class="btn-secondary">Call Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+      MAYDAQ TOURS & SAFARI provides reliable and comfortable travel solutions including Desert Safari,
+      City Tours, and complete travel assistance. We focus on quality service, safety, and customer satisfaction.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section class="services" id="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+      <div class="service-card">Desert Safari</div>
+      <div class="service-card">City Tours</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Call or WhatsApp us for bookings and inquiries</p>
+    <a href="tel:+971000000000">Call Now</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 <span>MAYDAQ Tours and Travels</span>. All Rights Reserved.</p>
+  </footer>
+
+  <!-- WhatsApp -->
+  <a class="whatsapp" href="https://wa.me/971000000000" target="_blank">WhatsApp</a>
+
+</body>
+</html>
+
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 <span>MAYDAQ Tours & Travels</span>. All Rights Reserved.</p>
+  </footer>
+
+  <!-- WhatsApp -->
+  <a class="whatsapp" href="https://wa.me/971000000000" target="_blank">WhatsApp</a>
+
+</body>
+</html>
